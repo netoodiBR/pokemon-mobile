@@ -1,19 +1,19 @@
 <ion-header>
   <ion-toolbar color="primary">
-    <ion-title>Poké Sorteio</ion-title>
+    <ion-title>Poké aleatório</ion-title>
   </ion-toolbar>
 </ion-header>
 
 <ion-content>
   <main class="page-wrap">
     <div class="intro">
-      <span class="eyebrow">BUSCA 01 · POKÉDEX</span>
-      <h1>Pokémon Aleatório</h1>
-      <p>Descubra um Pokémon sorteado entre os 100 primeiros da Pokédex.</p>
+      <span class="eyebrow">tela 1</span>
+      <h1>Pokémon aleatório</h1>
+      <p>Descubra um Pokémon</p>
     </div>
 
     <ion-button expand="block" (click)="buscarPokemon()" [disabled]="carregando">
-      Buscar Pokémon
+      Buscar pokémon
     </ion-button>
 
     <div class="state-panel" *ngIf="carregando" role="status" aria-live="polite">
@@ -22,7 +22,7 @@
     </div>
 
     <div class="error-panel" *ngIf="erro" role="alert">
-      <strong>Ops! Algo deu errado.</strong>
+      <strong>Algo deu errado.</strong>
       <p>{{ erro }}</p>
     </div>
 
