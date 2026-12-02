@@ -1,0 +1,51 @@
+@import '@ionic/angular/css/core.css';
+@import '@ionic/angular/css/normalize.css';
+@import '@ionic/angular/css/structure.css';
+@import '@ionic/angular/css/typography.css';
+@import '@ionic/angular/css/display.css';
+@import '@ionic/angular/css/padding.css';
+
+:root {
+  --ion-color-primary: #b42332;
+  --ion-color-primary-rgb: 180, 35, 50;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #9e1f2c;
+  --ion-color-primary-tint: #bc3947;
+  --ion-background-color: #f7f7fa;
+  --ion-text-color: #20263a;
+  --ion-font-family: system-ui, -apple-system, sans-serif;
+}
+
+ion-toolbar { --min-height: 58px; }
+ion-title { font-weight: 700; }
+ion-tab-bar {
+  --background: #ffffff;
+  --border: 1px solid #e3e5eb;
+  padding-top: 5px;
+}
+ion-tab-button { --color: #596276; --color-selected: #b42332; }
+.page-wrap { max-width: 480px; margin: 0 auto; padding: 28px 20px 24px; }
+.intro { margin-bottom: 24px; }
+.eyebrow { color: #b42332; font-size: 11px; font-weight: 800; letter-spacing: 1.6px; }
+.intro h1 { font-size: clamp(25px, 6vw, 32px); font-weight: 800; margin: 10px 0; line-height: 1.15; }
+.intro p { color: #596276; line-height: 1.6; margin: 0; font-size: 15px; }
+ion-button { --border-radius: 12px; min-height: 50px; font-weight: 700; text-transform: none; letter-spacing: 0; margin: 0 0 22px; }
+.pokemon-card { margin: 0; border-radius: 20px; background: #fff; box-shadow: 0 5px 20px #20263a12; }
+.sprite-area { position: relative; min-height: 200px; display: grid; place-items: center; padding: 24px 12px 12px; background: radial-gradient(circle, #ffffff 0%, #fff1e8 70%); }
+.sprite-area ion-img { width: 164px; height: 164px; }
+.sprite-area ion-img::part(image) { object-fit: contain; image-rendering: pixelated; }
+.pokemon-number { position: absolute; top: 14px; right: 14px; font-size: 12px; font-weight: 700; color: #715b54; }
+.pokemon-name { text-transform: capitalize; font-size: 30px; font-weight: 800; color: #20263a; }
+.weight { display: flex; align-items: center; justify-content: space-between; border-radius: 10px; padding: 14px 16px; background: #f0f2f6; color: #454e62; }
+.weight strong { color: #20263a; font-size: 20px; }
+.state-panel, .error-panel { border-radius: 16px; padding: 26px 20px; line-height: 1.5; background: #fff; }
+.state-panel { text-align: center; border: 1px solid #e3e5eb; }
+.state-panel p, .error-panel p { margin: 8px 0 0; font-size: 14px; }
+.state-panel p { color: #596276; }
+.state-panel ion-spinner { color: #b42332; width: 34px; height: 34px; }
+.error-panel { background: #fff0f0; border: 1px solid #f4c8c8; color: #8d1c28; }
+.empty-state { padding: 40px 20px; }
+.pokeball { position: relative; width: 58px; height: 58px; margin: 0 auto 18px; border: 4px solid #30374b; border-radius: 50%; background: linear-gradient(#d24450 0 45%, #30374b 45% 55%, #fff 55%); }
+.pokeball::after { content: ''; position: absolute; width: 17px; height: 17px; left: 50%; top: 50%; transform: translate(-50%, -50%); border: 4px solid #30374b; border-radius: 50%; background: #fff; }
+.source { text-align: center; color: #697386; font-size: 12px; margin: 24px 0 0; }

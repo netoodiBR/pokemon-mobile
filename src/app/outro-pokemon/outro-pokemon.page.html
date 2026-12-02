@@ -1,0 +1,55 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Poké Sorteio</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <main class="page-wrap">
+    <div class="intro">
+      <span class="eyebrow">BUSCA 02 · POKÉDEX</span>
+      <h1>Outro Pokémon Aleatório</h1>
+      <p>Faça uma nova descoberta nesta tela, independente da primeira.</p>
+    </div>
+
+    <ion-button expand="block" (click)="buscarPokemon()" [disabled]="carregando">
+      Buscar Outro Pokémon
+    </ion-button>
+
+    <div class="state-panel" *ngIf="carregando" role="status" aria-live="polite">
+      <ion-spinner name="crescent"></ion-spinner>
+      <p>Carregando Pokémon...</p>
+    </div>
+
+    <div class="error-panel" *ngIf="erro" role="alert">
+      <strong>Ops! Algo deu errado.</strong>
+      <p>{{ erro }}</p>
+    </div>
+
+    <ion-card class="pokemon-card" *ngIf="pokemon as p">
+      <div class="sprite-area">
+        <span class="pokemon-number">Nº {{ p.id | number:'3.0-0' }}</span>
+        <ion-img *ngIf="p.sprites.front_default; else semImagem"
+          [src]="p.sprites.front_default" [alt]="'Imagem de ' + p.name"></ion-img>
+        <ng-template #semImagem><p>Imagem indisponível.</p></ng-template>
+      </div>
+      <ion-card-header>
+        <ion-card-subtitle>Pokémon encontrado</ion-card-subtitle>
+        <ion-card-title class="pokemon-name">{{ p.name }}</ion-card-title>
+      </ion-card-header>
+      <ion-card-content>
+        <div class="weight">
+          <span>Peso</span>
+          <strong>{{ p.weight / 10 | number:'1.1-1' }} kg</strong>
+        </div>
+      </ion-card-content>
+    </ion-card>
+
+    <div class="state-panel empty-state" *ngIf="!pokemon && !carregando && !erro">
+      <div class="pokeball" aria-hidden="true"></div>
+      <strong>Quem será o próximo?</strong>
+      <p>Toque no botão acima para descobrir.</p>
+    </div>
+    <p class="source">Dados fornecidos pela PokéAPI</p>
+  </main>
+</ion-content>
