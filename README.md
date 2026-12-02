@@ -1,6 +1,6 @@
 # Poké Sorteio ------- Pokémon Aleatório
 
-Aplicativo mobile desenvolvido para a atividade de revisão da segunda avaliação de MOBILE. O objetivo é consultar a PokéAPI e apresentar Pokémon aleatórios (IDs de 1 a 100), com imagem, nome e peso em quilogramas.
+Aplicativo mobile. O objetivo é consultar a PokéAPI e apresentar Pokémon aleatórios (IDs de 1 a 100), com imagem, nome e peso em quilogramas.
 
 ## Tecnologias
 
@@ -70,6 +70,23 @@ O serviço retorna um `Observable<Pokemon>`. Cada página utiliza `subscribe()` 
 6. Para observar o carregamento, use a opção de rede lenta das ferramentas de desenvolvedor do navegador.
 7. Com o aplicativo já aberto, desative a rede e faça outra busca. Verifique a mensagem de erro; reative a rede e tente novamente.
 8. Confira que a aplicação continua legível no modo responsivo para celulares.
+
+## Solução de problemas
+
+Caso o aplicativo apresente uma tela branca ao iniciar,
+verifique se as dependências estão instaladas corretamente.
+
+Limpe o cache do Angular:
+
+```bash
+npx ng cache clean
+```
+
+Execute novamente:
+
+```bash
+npm start
+```
 
 ## API
 
