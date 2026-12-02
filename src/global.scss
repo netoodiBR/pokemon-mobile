@@ -6,15 +6,15 @@
 @import '@ionic/angular/css/padding.css';
 
 :root {
-  --ion-color-primary: #b42332;
-  --ion-color-primary-rgb: 180, 35, 50;
+  --ion-color-primary: #cc2929;
+  --ion-color-primary-rgb: 204, 41, 41;
   --ion-color-primary-contrast: #ffffff;
   --ion-color-primary-contrast-rgb: 255, 255, 255;
-  --ion-color-primary-shade: #9e1f2c;
-  --ion-color-primary-tint: #bc3947;
-  --ion-background-color: #f7f7fa;
-  --ion-text-color: #20263a;
-  --ion-font-family: system-ui, -apple-system, sans-serif;
+  --ion-color-primary-shade: #b42424;
+  --ion-color-primary-tint: #d13e3e;
+  --ion-background-color: #eeeeee;
+  --ion-text-color: #222222;
+  --ion-font-family: Arial, sans-serif;
 }
 
 ion-toolbar { --min-height: 58px; }
