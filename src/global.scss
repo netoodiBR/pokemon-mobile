@@ -30,8 +30,13 @@ ion-tab-button { --color: #596276; --color-selected: #b42332; }
 .eyebrow { color: #b42332; font-size: 11px; font-weight: 800; letter-spacing: 1.6px; }
 .intro h1 { font-size: clamp(25px, 6vw, 32px); font-weight: 800; margin: 10px 0; line-height: 1.15; }
 .intro p { color: #596276; line-height: 1.6; margin: 0; font-size: 15px; }
-ion-button { --border-radius: 12px; min-height: 50px; font-weight: 700; text-transform: none; letter-spacing: 0; margin: 0 0 22px; }
-.pokemon-card { margin: 0; border-radius: 20px; background: #fff; box-shadow: 0 5px 20px #20263a12; }
+ion-button {
+  --border-radius: 6px;
+  min-height: 45px;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin: 0 0 20px;
+}.pokemon-card { margin: 0; border-radius: 20px; background: #fff; box-shadow: 0 5px 20px #20263a12; }
 .sprite-area { position: relative; min-height: 200px; display: grid; place-items: center; padding: 24px 12px 12px; background: radial-gradient(circle, #ffffff 0%, #fff1e8 70%); }
 .sprite-area ion-img { width: 164px; height: 164px; }
 .sprite-area ion-img::part(image) { object-fit: contain; image-rendering: pixelated; }
